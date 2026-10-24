@@ -21,6 +21,9 @@ app.whenReady().then(() => {
   registrarRutinaIPC(rutinaService)
 
   const win = new BrowserWindow({
+    frame: false,
+    width: 1200,
+    height: 800,
     webPreferences: {
       contextIsolation: true,
       nodeIntegration: false,
