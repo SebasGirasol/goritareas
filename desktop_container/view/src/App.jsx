@@ -1,11 +1,7 @@
+import DashboardDia from "./pages/gestionDia/DashboardDia";
+
 function App() {
-
-
-    return (
-        <>
-            
-        </>
-    );
+    return <DashboardDia/>
 }
 
 export default App;

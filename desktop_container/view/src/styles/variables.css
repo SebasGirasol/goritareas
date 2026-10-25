@@ -1,0 +1,14 @@
+:root[data-theme="light"] {
+  --text: #151415;
+  --background: #f1eef0;
+  --primary: #682755;
+  --secondary: #c49cba;
+  --accent: #8c4a7c;
+}
+:root[data-theme="dark"] {
+  --text: #ebeaeb;
+  --background: #110e10;
+  --primary: #d897c6;
+  --secondary: #633b59;
+  --accent: #b573a5;
+}
