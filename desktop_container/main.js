@@ -4,6 +4,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { crearDependencias } from "./model/crearDependencias.js";
 import registrarRutinaIPC from "./controller/IPC/rutinaIPC.js";
+import registrarActividadIPC from "./controller/IPC/actividadIPC.js";
+import registrarTareaIPC from "./controller/IPC/tareaIPC.js";
+import registrarSeguimientoIPC from "./controller/IPC/seguimientoIPC.js";
 
 
 const __filename = fileURLToPath(import.meta.url);
@@ -18,7 +21,10 @@ app.whenReady().then(() => {
     seguimientoService
   } = crearDependencias(db);
 
-  registrarRutinaIPC(rutinaService)
+  registrarRutinaIPC(rutinaService);
+  registrarActividadIPC(actividadService);
+  registrarTareaIPC(tareaService);
+  registrarSeguimientoIPC(seguimientoService);
 
   const win = new BrowserWindow({
     frame: false,
