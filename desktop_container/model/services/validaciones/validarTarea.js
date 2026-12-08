@@ -7,7 +7,6 @@ export default function validarTarea(tarea) {
 
     const validaciones = [
         () => validarNombre(tarea.nombre),
-        () => validarIcono(tarea.icono),
         () => validarFecha(tarea.fecha, false)
     ];
 

@@ -7,6 +7,7 @@ import registrarRutinaIPC from "./controller/IPC/rutinaIPC.js";
 import registrarActividadIPC from "./controller/IPC/actividadIPC.js";
 import registrarTareaIPC from "./controller/IPC/tareaIPC.js";
 import registrarSeguimientoIPC from "./controller/IPC/seguimientoIPC.js";
+import { inicializarBD } from "./model/database/schemas.js";
 
 
 const __filename = fileURLToPath(import.meta.url);
@@ -14,6 +15,8 @@ const __dirname = path.dirname(__filename);
 
 app.whenReady().then(() => {
 
+  inicializarBD(db);
+  
   const {
     rutinaService,
     actividadService,

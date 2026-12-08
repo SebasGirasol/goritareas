@@ -7,7 +7,7 @@ export default class TareaRepository extends Repository{
     }
 
     crear(tarea) {
-        const sentencia  = (`
+        const sentencia = this.db.prepare(`
             INSERT INTO ${this.tabla}
                 (nombre, completa, fecha)
             VALUES
@@ -26,7 +26,7 @@ export default class TareaRepository extends Repository{
     }
 
     actualizar(tarea) {
-        const sentencia = (`
+        const sentencia = this.db.prepare(`
             UPDATE ${this.tabla}
             SET
                 nombre = ?,
